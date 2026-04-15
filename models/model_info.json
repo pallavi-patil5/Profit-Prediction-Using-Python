@@ -1,0 +1,14 @@
+{
+    "best_model": "Ridge",
+    "best_params": {
+        "model__alpha": 0.1,
+        "poly__degree": 1
+    },
+    "RMSE": 7981.5175,
+    "MAE": 6509.6748,
+    "R2": 0.9215,
+    "Train_RMSE": 7416.95,
+    "CV_RMSE": 8407.92,
+    "Overfit_Gap": 990.97,
+    "trained_on": "2026-04-15 23:14:48"
+}
